@@ -1,0 +1,1 @@
+Hengki Wijaya currently works at the Research and Publishing, Sekolah Tinggi Filsafat Jaffray Makassar. Hengki does research in Ethics and Educational Science. Now I am a Chief of Editor at Jurnal Jaffray (Journal of Jaffray) http://ojs.sttjaffray.ac.id/index.php/JJV71
